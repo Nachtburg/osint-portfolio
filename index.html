@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSINT ケーススタディ集</title>
+<style>
+body{font-family:"Hiragino Sans","Noto Sans JP",sans-serif;max-width:860px;margin:32px auto;padding:0 16px;color:#1a1a1a;background:#fff;line-height:1.8;font-size:15px}
+h1{font-size:24px;border-bottom:3px solid #1f3a5f;padding-bottom:6px}
+h2{font-size:18px;border-left:5px solid #1f3a5f;padding-left:8px;margin-top:32px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid #c8ccd2;padding:6px 8px;vertical-align:top;text-align:left}
+th{background:#eef1f5}
+a{color:#1f3a5f}
+</style>
+</head>
+<body>
+<h1>OSINT ケーススタディ集</h1>
+<p>公開情報だけを使った受動的な調査（パッシブOSINT）の実施例です。調査対象のサーバーへの接続、スキャン、脆弱性検査、漏えい情報の取得は行っていません。</p>
+<table>
+<thead><tr><th>ID</th><th>題材</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td><a href="OSINT-001/OSINT-001_public.html">OSINT-001</a></td><td>お名前.com デスクトップクラウド事案（2026年10月）</td><td>犯行サイト・ミラーとされた2ドメインのインフラ関連性。登録情報・DNS・証明書透明性ログ・IP割当情報の照合</td></tr>
+</tbody>
+</table>
+<h2>調査の方針</h2>
+<ul>
+<li>取得した応答はそのまま保存し、取得時刻・取得元・SHA-256を台帳に記録しています。</li>
+<li>所見は「確認済み／強い推定／仮説／未確認」に分けて書いています。</li>
+<li>共通点が見つかっても、運営主体が同一だとは断定しません。</li>
+<li>公開版では、攻撃者や第三者に関係するドメイン名・IPアドレス・識別子を伏せています。</li>
+</ul>
+<h2>サービス</h2>
+<p>自社が所有・管理するドメインについて、外部から見える公開資産の棚卸しとリスク確認を行います（書面での許可が前提です）。</p>
+</body>
+</html>
